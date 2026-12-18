@@ -55,14 +55,6 @@ header{position:sticky;top:0;z-index:20;background:rgba(245,241,235,.92);backdro
 .hero h1 em{font-style:italic;color:var(--berry)}
 .hero .lead{margin-bottom:30px;font-size:1.04rem}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.hl{display:grid;gap:14px}
-.hl-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:26px 26px 24px;transition:transform .35s,border-color .35s}
-.hl-card:hover{transform:translateY(-4px);border-color:var(--berry)}
-.hl-card:nth-child(2){margin-left:0}
-@media(min-width:900px){.hl-card:nth-child(2){margin-left:36px}}
-.hl-size{font-family:var(--serif);font-size:3.4rem;line-height:1;color:var(--berry);font-weight:300}
-.hl-card h3{margin:8px 0 6px}
-.hl-card p{color:var(--ink2);font-size:.92rem}
 
 /* Gallery */
 .head{margin-bottom:34px}
@@ -74,14 +66,6 @@ header{position:sticky;top:0;z-index:20;background:rgba(245,241,235,.92);backdro
 .shot img{width:100%;height:100%;object-fit:cover;object-position:center}
 .shot figcaption{padding:12px 14px 14px;font-size:.84rem;color:var(--ink2);line-height:1.45}
 .shot figcaption b{display:block;color:var(--cocoa);font-weight:600;font-size:.88rem}
-
-/* Base */
-.bases{display:grid;gap:18px}
-@media(min-width:760px){.bases{grid-template-columns:1fr 1fr}}
-.base{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:30px}
-.base h3{font-size:1.9rem;margin-bottom:10px}
-.base p{color:var(--ink2);margin-bottom:12px}
-.base small{color:var(--berry);font-weight:500}
 
 /* Momen */
 .occ{max-width:820px}
@@ -176,25 +160,24 @@ footer p+p{margin-top:6px}
   <div class="wrap">
     <div class="head rv">
       <h2>Galeri kue</h2>
-      <p class="lead">Contoh desain bento dan whole cake. Foto di bawah adalah penampung yang bisa diganti dengan foto asli.</p>
+      <p class="lead">Contoh desain bento dan whole cake dari koleksi Mamini Bakes Jakarta Selatan.</p>
     </div>
     <div class="grid4">
-      <!-- GANTI FOTO: unggah file ke folder img/ di repo GitHub Pages dengan nama persis seperti di src. Rasio ideal 4:5 (mis. 1080x1350). -->
       <figure class="shot rv">
-        <div class="ph"><img src="img/mamini-bento-floral.jpg" alt="Bento cake 10 cm dengan dekorasi floral dan ucapan" loading="lazy" onerror="this.style.display='none'"></div>
-        <figcaption><b>Bento Cake 10 cm</b>Floral dan ucapan</figcaption>
-      </figure>
-      <figure class="shot rv">
-        <div class="ph"><img src="img/mamini-whole-character.jpg" alt="Whole cake 16 cm dengan custom karakter" loading="lazy" onerror="this.style.display='none'"></div>
-        <figcaption><b>Whole Cake 16 cm</b>Custom karakter</figcaption>
-      </figure>
-      <figure class="shot rv">
-        <div class="ph"><img src="img/mamini-whole-strawberry.jpg" alt="Whole cake 16 cm dengan strawberry dan cream" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="https://raw.githubusercontent.com/zeekreasi/maminibakes/refs/heads/main/Whole%20cake%20Diameter%2016%20cm%20Untuk%20base%20cake%20tersedia%20pilihan-%F0%9F%A7%80%20Burnt%20Cheesecake%F0%9F%8D%AB%20Brownies%E2%9C%A8%20Ready%20u.jpg" alt="Whole cake 16 cm dengan strawberry dan cream" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
         <figcaption><b>Whole Cake 16 cm</b>Strawberry dan cream</figcaption>
       </figure>
       <figure class="shot rv">
-        <div class="ph"><img src="img/mamini-bento-portrait.jpg" alt="Bento cake 10 cm dengan custom portrait" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="ph"><img src="https://raw.githubusercontent.com/zeekreasi/maminibakes/refs/heads/main/Whole%20cake%20Diameter%2016%20cm%20Untuk%20base%20cake%20tersedia%20pilihan-%F0%9F%A7%80%20Burnt%20Cheesecake%F0%9F%8D%AB%20Brownies%E2%9C%A8%20Ready%20u%20(1).jpg" alt="Whole cake 16 cm dengan custom karakter" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
+        <figcaption><b>Whole Cake 16 cm</b>Custom karakter</figcaption>
+      </figure>
+      <figure class="shot rv">
+        <div class="ph"><img src="https://raw.githubusercontent.com/zeekreasi/maminibakes/refs/heads/main/Bento%20cake%20diameter%2010cmUntuk%20base%20cake%20tersedia%20pilihan-%F0%9F%A7%80%20Burnt%20Cheesecake%F0%9F%8D%AB%20BrowniesMau%20request.jpg" alt="Bento cake 10 cm dengan custom portrait" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
         <figcaption><b>Bento Cake 10 cm</b>Custom portrait</figcaption>
+      </figure>
+      <figure class="shot rv">
+        <div class="ph"><img src="https://raw.githubusercontent.com/zeekreasi/maminibakes/refs/heads/main/Bento%20cake%20Diameter%2010%20cm%20Untuk%20base%20cake%20tersedia%20pilihan-%F0%9F%A7%80%20Burnt%20Cheesecake%F0%9F%8D%AB%20Brownies%E2%9C%A8%20Ready%20u.jpg" alt="Bento cake 10 cm dengan dekorasi floral dan ucapan" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></div>
+        <figcaption><b>Bento Cake 10 cm</b>Floral dan ucapan</figcaption>
       </figure>
     </div>
   </div>
@@ -242,7 +225,7 @@ footer p+p{margin-top:6px}
           </select>
         </div>
         <div class="f">
-          <label for="base">Base cake</label>
+          <label for="baseSel">Base cake</label>
           <select id="baseSel">
             <option>Burnt Cheesecake</option>
             <option>Brownies</option>
@@ -320,7 +303,7 @@ footer p+p{margin-top:6px}
 
 <footer>
   <div class="wrap">
-    <p>&copy; 2026 Demo Mamini Bakes Jakarta Selatan by Zee Kreasi.</p>
+    <p>© 2026 Demo Mamini Bakes Jakarta Selatan by Zee Kreasi.</p>
     <p>Ini halaman demo untuk contoh desain, bukan situs resmi Mamini Bakes Jakarta Selatan.</p>
   </div>
 </footer>
